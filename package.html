@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+
+<head> <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1"> <!-- Font Awesome -->
+    <script src="https://kit.fontawesome.com/a646d08f7d.js" crossorigin="anonymous"></script> <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <title>Packages - Chalo-Chale</title>
+</head>
+
+<body class="d-flex flex-column min-vh-100"> <!-- ================= NAVBAR ================= -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid"> <!-- Logo --> <a class="navbar-brand fw-bold" href="index.html"> <i
+                    class="fa-solid fa-map-location-dot"></i> Chalo-Chale </a> <!-- Mobile Menu Button --> <button
+                class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span
+                    class="navbar-toggler-icon"></span> </button> <!-- Navigation Links -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"> <a class="nav-link" href="index.html"> Home </a> </li>
+                    <li class="nav-item"> <a class="nav-link" href="destination.html"> Destinations </a> </li>
+                    <li class="nav-item"> <a class="nav-link active" aria-current="page" href="package.html"> Packages
+                        </a> </li>
+                    <li class="nav-item"> <a class="nav-link" href="booking.html"> Bookings </a> </li>
+                    <li class="nav-item"> <a class="nav-link" href="contact.html"> Contact Us </a> </li>
+                </ul> <!-- Register Button --> <a href="register.html" class="btn btn-primary me-md-2 ms-1"> <i
+                        class="fa-solid fa-user-plus"></i> </a> <!-- Login Button --> <a href="login.html"
+                    class="btn btn-primary me-md-2 ms-1"> <i class="fa-solid fa-right-to-bracket"></i> Login </a>
+            </div>
+        </div>
+    </nav> <!-- ================= MAIN CONTENT ================= -->
+    <main class="bg-light flex-grow-1"> <!-- Page Heading -->
+        <section class="text-center py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <h1 class="display-5 fw-bold"> Top Travel Packages </h1>
+                        <p class="lead"> Explore the most popular packages with Chalo-Chale. </p>
+                    </div>
+                </div> <!-- ================= PACKAGE CARDS ================= -->
+                <div class="row g-4 mt-4"> <!-- Goa Package -->
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <div class="card shadow h-100">
+                            <div class="card-body text-center d-flex flex-column">
+                                <h5 class="card-title fw-bold"> Goa Beach Package </h5>
+                                <p class="card-text"> 4 days, 3 nights </p>
+                                <h4 class="text-success fw-bold"> ₹19,299 </h4>
+                                <div class="d-grid gap-2 mt-auto pt-3"> <button class="btn btn-primary" type="button"
+                                        data-bs-toggle="modal" data-bs-target="#goaModal"> Explore </button> </div>
+                            </div>
+                        </div>
+                    </div> <!-- Bali Package -->
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <div class="card shadow h-100">
+                            <div class="card-body text-center d-flex flex-column">
+                                <h5 class="card-title fw-bold"> Bali Adventure Package </h5>
+                                <p class="card-text"> 7 days, 6 nights </p>
+                                <h4 class="text-success fw-bold"> ₹90,299 </h4>
+                                <div class="d-grid gap-2 mt-auto pt-3"> <button class="btn btn-primary" type="button"
+                                        data-bs-toggle="modal" data-bs-target="#baliModal"> Explore </button> </div>
+                            </div>
+                        </div>
+                    </div> <!-- Manali Package -->
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <div class="card shadow h-100">
+                            <div class="card-body text-center d-flex flex-column">
+                                <h5 class="card-title fw-bold"> Manali Package </h5>
+                                <p class="card-text"> 6 days, 5 nights </p>
+                                <h4 class="text-success fw-bold"> ₹16,499 </h4>
+                                <div class="d-grid gap-2 mt-auto pt-3"> <button class="btn btn-primary" type="button"
+                                        data-bs-toggle="modal" data-bs-target="#manaliModal"> Explore </button> </div>
+                            </div>
+                        </div>
+                    </div> <!-- Maldives Package -->
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <div class="card shadow h-100">
+                            <div class="card-body text-center d-flex flex-column">
+                                <h5 class="card-title fw-bold"> Maldives Package </h5>
+                                <p class="card-text"> 7 days, 6 nights </p>
+                                <h4 class="text-success fw-bold"> ₹72,499 </h4>
+                                <div class="d-grid gap-2 mt-auto pt-3"> <button class="btn btn-primary" type="button"
+                                        data-bs-toggle="modal" data-bs-target="#maldivesModal"> Explore </button> </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main> <!-- ================= GOA MODAL ================= -->
+    <div class="modal fade" id="goaModal" tabindex="-1" aria-labelledby="goaModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold" id="goaModalLabel"> Goa Beach Package </h5> <button type="button"
+                        class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p> Enjoy a relaxing 4-day, 3-night getaway to the beautiful beaches of Goa. </p>
+                    <h5 class="text-success"> ₹19,299 </h5>
+                    <p class="mb-0"> Perfect for a short beach vacation. </p>
+                </div>
+                <div class="modal-footer"> <a href="booking.html" class="btn btn-success"> Book Now </a> <button
+                        type="button" class="btn btn-secondary" data-bs-dismiss="modal"> Close </button> </div>
+            </div>
+        </div>
+    </div> <!-- ================= BALI MODAL ================= -->
+    <div class="modal fade" id="baliModal" tabindex="-1" aria-labelledby="baliModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold" id="baliModalLabel"> Bali Adventure Package </h5> <button
+                        type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p> Experience an exciting 7-day, 6-night adventure through beautiful Bali. </p>
+                    <h5 class="text-success"> ₹90,299 </h5>
+                    <p class="mb-0"> Ideal for travelers looking for adventure and unforgettable experiences. </p>
+                </div>
+                <div class="modal-footer"> <a href="booking.html" class="btn btn-success"> Book Now </a> <button
+                        type="button" class="btn btn-secondary" data-bs-dismiss="modal"> Close </button> </div>
+            </div>
+        </div>
+    </div> <!-- ================= MANALI MODAL ================= -->
+    <div class="modal fade" id="manaliModal" tabindex="-1" aria-labelledby="manaliModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold" id="manaliModalLabel"> Manali Package </h5> <button type="button"
+                        class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p> Spend 6 days and 5 nights exploring the beautiful mountains of Manali. </p>
+                    <h5 class="text-success"> ₹16,499 </h5>
+                    <p class="mb-0"> A great choice for mountain lovers and adventure seekers. </p>
+                </div>
+                <div class="modal-footer"> <a href="booking.html" class="btn btn-success"> Book Now </a> <button
+                        type="button" class="btn btn-secondary" data-bs-dismiss="modal"> Close </button> </div>
+            </div>
+        </div>
+    </div> <!-- ================= MALDIVES MODAL ================= -->
+    <div class="modal fade" id="maldivesModal" tabindex="-1" aria-labelledby="maldivesModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold" id="maldivesModalLabel"> Maldives Package </h5> <button
+                        type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p> Enjoy a luxurious 7-day, 6-night tropical vacation in the Maldives. </p>
+                    <h5 class="text-success"> ₹72,499 </h5>
+                    <p class="mb-0"> Perfect for a peaceful and relaxing island getaway. </p>
+                </div>
+                <div class="modal-footer"> <a href="booking.html" class="btn btn-success"> Book Now </a> <button
+                        type="button" class="btn btn-secondary" data-bs-dismiss="modal"> Close </button> </div>
+            </div>
+        </div>
+    </div> <!-- ================= FOOTER ================= -->
+    <footer class="text-center fs-5 bg-dark text-white py-3"> <span> &copy; 2024 Chalo-Chale. All rights reserved |
+            Developer Manas Maydeo </span> </footer> <!-- ================= BOOTSTRAP JS ================= -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcG6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"> </script>
+</body>
+
+</html>

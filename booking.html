@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <script src="https://kit.fontawesome.com/a646d08f7d.js" crossorigin="anonymous"></script>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+        crossorigin="anonymous">
+
+    <title>Bookings - Chalo-Chale</title>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+        <div class="container-fluid">
+
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="fa-solid fa-map-location-dot"></i>
+                Chalo-Chale
+            </a>
+
+            <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNav"
+                aria-controls="navbarNav"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            Home
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="destination.html">
+                            Destinations
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="package.html">
+                            Packages
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="booking.html">
+                            Bookings
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">
+                            Contact Us
+                        </a>
+                    </li>
+
+                </ul>
+
+                <a href="register.html" class="btn btn-primary me-md-2 ms-1">
+                    <i class="fa-solid fa-user-plus"></i>
+                </a>
+
+                <a href="login.html" class="btn btn-primary me-md-2 ms-1">
+                    <i class="fa-solid fa-right-to-bracket"></i>
+                    Login
+                </a>
+
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- Booking Section -->
+    <section class="bg-light py-5">
+
+        <div class="container">
+
+            <!-- Page Heading -->
+            <div class="text-center mb-4">
+
+                <h1 class="display-5 fw-bold">
+                    Book Your Trip
+                </h1>
+
+                <p class="lead">
+                    Plan your perfect getaway with our exclusive travel packages.
+                </p>
+
+            </div>
+
+
+            <!-- Booking Card -->
+            <div class="card shadow p-4 mx-auto rounded-4" style="max-width: 700px;">
+
+                <form>
+
+                    <h2 class="card-title text-center fw-bold mb-4">
+                        Book Your Trip
+                    </h2>
+
+
+                    <!-- Name + Email -->
+                    <div class="row">
+
+                        <div class="col-md-6 mb-3">
+
+                            <label for="fullname" class="form-label">
+                                Full Name
+                            </label>
+
+                            <input
+                                type="text"
+                                id="fullname"
+                                class="form-control"
+                                placeholder="Enter your full name">
+
+                        </div>
+
+
+                        <div class="col-md-6 mb-3">
+
+                            <label for="email" class="form-label">
+                                Email Address
+                            </label>
+
+                            <input
+                                type="email"
+                                id="email"
+                                class="form-control"
+                                placeholder="Enter your email address">
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Phone + Destination -->
+                    <div class="row">
+
+                        <div class="col-md-6 mb-3">
+
+                            <label for="phone" class="form-label">
+                                Phone Number
+                            </label>
+
+                            <input
+                                type="tel"
+                                id="phone"
+                                class="form-control"
+                                placeholder="Enter your phone number">
+
+                        </div>
+
+
+                        <div class="col-md-6 mb-3">
+
+                            <label for="destination" class="form-label">
+                                Destination
+                            </label>
+
+                            <select
+                                id="destination"
+                                class="form-select">
+
+                                <option selected>
+                                    Select your destination
+                                </option>
+
+                                <option value="goa">
+                                    Goa
+                                </option>
+
+                                <option value="bali">
+                                    Bali
+                                </option>
+
+                                <option value="manali">
+                                    Manali
+                                </option>
+
+                                <option value="maldives">
+                                    Maldives
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Date + Travelers -->
+                    <div class="row">
+
+                        <div class="col-md-6 mb-3">
+
+                            <label for="travelDate" class="form-label">
+                                Travel Date
+                            </label>
+
+                            <input
+                                type="date"
+                                id="travelDate"
+                                class="form-control">
+
+                        </div>
+
+
+                        <div class="col-md-6 mb-3">
+
+                            <label for="travelers" class="form-label">
+                                Number of Travelers
+                            </label>
+
+                            <input
+                                type="number"
+                                id="travelers"
+                                class="form-control"
+                                placeholder="Number of travelers"
+                                min="1">
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Comments -->
+                    <div class="mb-3">
+
+                        <label for="comments" class="form-label">
+                            Comments
+                        </label>
+
+                        <textarea
+                            id="comments"
+                            class="form-control"
+                            rows="4"
+                            placeholder="Any special requirements or comments?"></textarea>
+
+                    </div>
+
+
+                    <!-- Submit -->
+                    <div class="d-grid mt-4">
+
+                        <button
+                            type="submit"
+                            class="btn btn-success btn-lg">
+
+                            <i class="fa-solid fa-paper-plane"></i>
+                            Submit Booking Request
+
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="text-center fs-6 bg-dark text-white py-4">
+
+        <span>
+            &copy; 2024 Chalo-Chale. All rights reserved |
+            Developer Manas Maydeo
+        </span>
+
+    </footer>
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcG6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous">
+    </script>
+
+</body>
+
+</html>
